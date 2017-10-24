@@ -27,6 +27,14 @@ Thanks to BliBli.com sebagai host penyelenggaraan meetup pertama ini.
 ## Materi Presentasi Kegiatan
 Berikut materi presentasi pada kegiatan tersebut.
 
+1. [Paulus Tamba | SIEM - Key Performance Indicator](https://github.com/cdefcomm/meetup/blob/master/1st%20Meetup%20-%2022%20Oktober%202017/SIEM%20-%20Key%20Performance%20Indicator.pdf)
+2. [Adi Nugroho | Playing Around with Fake CCleaner and Cuckoo](https://github.com/cdefcomm/meetup/blob/master/1st%20Meetup%20-%2022%20Oktober%202017/CCleaner%20v2.pdf)
+3. Sida Nama | Logging and Log Management and How Useful They Are
+4. Digit Oktavianto | Demistifying Threat Hunting
+5. Denny Nugraha | Common Sense Security
+
+
+
 
 
 
