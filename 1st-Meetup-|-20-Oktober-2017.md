@@ -22,6 +22,7 @@ Thanks to BliBli.com sebagai host penyelenggaraan meetup pertama ini.
 ### Adi Nugroho mempresentasikan "Playing Around with Fake CCleaner and Cuckoo"
 ![](https://github.com/cdefcomm/meetup/blob/master/1st%20Meetup%20-%2022%20Oktober%202017/Foto/adi-nugroho.jpeg)
 
+### Sharing Session
 ![](https://github.com/cdefcomm/meetup/blob/master/1st%20Meetup%20-%2022%20Oktober%202017/Foto/sharing-session.jpeg)
 
 ## Materi Presentasi Kegiatan
