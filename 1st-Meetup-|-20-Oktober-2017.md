@@ -1,8 +1,8 @@
 # 1st Meetup - 20 Oktober 2017
 
-![](https://github.com/cdefcomm/meetup/blob/master/1st%20Meetup%20-%2022%20Oktober%202017/Foto/Poster.jpeg)
-
 Pada meetup yang pertama ini, kegiatan diselengarakan di salah kantor penyedia jasa e-commerce terbesar di Indonesia, yakni BliBli.com, Grha Niaga Thamrin, Jakarta Pusat pada tanggal 22 Oktober 2017. Di luar dugaan ternyata kegiatan yang diselenggarakan komunitas C|DEF ini mendapat sambutan positif dari kalangan pegiatan keamanan siber di Indonesia. Hal ini tercermin dari cukup banyaknya peserta kegiatan yang hadir pada meetup kali ini, latar belakang peserta kegiatan berasal dari berbagai latar belakang dan berbagai institusi baik sektor private, pemerintahan ataupun individual researcher.
+
+![](https://github.com/cdefcomm/meetup/blob/master/1st%20Meetup%20-%2022%20Oktober%202017/Foto/Poster.jpeg)
 
 Pada kegiatan kali ini acara dibagi ke dalam 2 (dua) sesi, yakni 
 * sesi pemaparan oleh narasumber yang merupakan anggota dan founder dari komunitas ini, 
