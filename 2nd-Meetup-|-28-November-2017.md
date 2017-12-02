@@ -12,6 +12,7 @@ Dalam gagasanya ini, Ahmad Zam Zami menyampaikan 3 hal pokok dari ide ini, yakni
 * Pengukuran Kemampuan (Skill)
 * Skema Penilaian
 * Teaming
+
 Pada skenario kompetisi ini, Red Team akan berhadap-hadapan dengan Blue Team untuk menembus perimeter keamanan yang dibangun oleh Blue Team. Namun berdasarkan hasil diskusi terdapat beberapa hal yang perlu menjadi diskusi lanjutan untuk merealisasikan gagasan ini, berikut beberapa isu tersebut :
 * Tujuan / goals diselenggarakannya kegiatan ini. Apakah sebagai media untuk melakukan regenerasi dari Blue Team, sehingga muncul kesadaran mengenai arti pentingnya Blue Team sebagai tim benteng pertahanan.
 * Berapa lama waktu yang disediakan bagi Blue Team untuk melakukan konfigurasi
