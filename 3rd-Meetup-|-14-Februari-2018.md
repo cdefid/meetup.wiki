@@ -6,7 +6,7 @@ Pada meetup kali ini (meetup ke-3), kini giliran PT. Datacomm yang menjadi lokas
 
 Kegiatan ini sengaja dilakukan di tanggal 14 Februari 2018, selain untuk memeriahkan hari Kasih Saya, tetapi juga sebagai hari peluncuran perdana Bulletin CDEF sebgai salah satu bentuk konkrit komunitas CDEF guna membangun dan mencerdaskan kehidupan bangsa khususnya dibidang cyber defense.
 
-Pada kali ini acara dibuka oleh General Manajer PT. Datacomm Diangraha yakni Pak Betha Aris Susanto, dalam sambutannya beliau sangat mendukung terselenggaranya acara ini dan sebagai salah satu bentuk untuk membangun kesatuan dalam membangun keamanan siber di negeri ini meski peserta kegiatan berasal dari background yang berbeda-beda.
+Pada kali ini acara dibuka oleh General Manajer Cybersecurity & Digital Transformation PT. Datacomm Diangraha yakni Bapak Betha Aris Susanto, dalam sambutannya beliau sangat mendukung terselenggaranya acara ini dan sebagai salah satu bentuk untuk membangun kesatuan dalam membangun keamanan siber di negeri ini meski peserta kegiatan berasal dari background yang berbeda-beda.
 
 ![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/IMG_0116.JPG)
 
