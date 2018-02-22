@@ -19,15 +19,34 @@ Secara konseptual terdapat 6(enam) area fungsional yang dijalankan di dalam sebu
 6. Self Assessment
 
 ### 2. Synchronising Information Security Actors
+Pada materi kali ini, pemapar yang merupakan co-founder komunitas CDEF mengangkat topik mengenai bagaimana permasalahan di lapangan dan cara membangun siknronisasi aktor keamanan informasi yang ada di Indonesia. Seperti diketahui bahwa aktor di dalam dunia keamanan informasi melibatkan "Triple Helix" yang tidak bisa saling terlepas satu sama lain, yakni Pemerintah selaku regulator, Vendor selaku penyedia jasa dan produk teknologi maupun obyek regulasi dan Pengguna selaku pemanfaat layanan dan obyek regulasi.
+
+Beberapa permasalahan yang diungkapkan mengenai kendala dalam terwujudnya sinkronisasi dari ketiga elemen tersebut yakni 
+1. Pemerintah selaku regulator yang kurang adaptif terhadap perubahan, serta program pembangunan kompentensi maupun arah pembangunan keamanan siber yang tidak berjalan efektif sehingga cenderung hilang arah
+2. Dominasi dari "Red Team" atau "Offensive Team" sehingg stigma yang terbentuk cenderung menimbulkan kesan bahwa keamanan siber hanyalah ranah offensive team saja, namun unsur defensif tidak begitu mendapat perhatian.
+3. Pelaku industri bergerak berdasarkan perimntaan pasar untuk bertahan di dalam persaingan usaha.
+4. Kekurang pahaman atau belum sadarnya pengguna mengenai dampak yang ditimbulkan dari security breach
+
 ![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/OIYB8397.jpg)
+
+Setidaknya ketiga hal tersebut menimbulkan dampak yang cukup signifikan bagi dunia keamanan siber, yakni menjadi biasnya penerapan keamanan informasi dan eksekusinya akibat dari regulator tidak memiliki arah yang jelas terhadap pencapaian tujuan, tidak adanya panduan bagi pengguna maupun industri dalam mengembangkan teknologi dan cenderung terbentuknya self regulation organization, keraguan akan manfaat dari penerapan keamanan informasi dan tidak adanya kontrol dari regulasi membuat nilai komersial dari profesi keamanan siber cenderung menurun.
+
+Hal inilah yang menjadi keprihatinan dari Firzha Ramadhan atau yang kerap disapa Mas Temon untuk membangun kolaborasi dan sinkronisasi yang efektif diantara ketiga elemen tersebut, sehingga penerapan keamanan informasi menjadi hal yang prioritas dan memiliki arah yang jelas, kampanye kesadaran dan budaya keamanan informasi digalakkan sehingga pengguna lebih memahami pentingnya keamanan informasi dan akhirnya profesi keamanan informasi akan mendapatkan tempat yang layak seperti halnya di negara maju.
+
+### Diskusi Panel
+
+### Launching Bulletin Komunitas CDEF
+
 
 ## Dokumentasi Foto Kegiatan
 
 
 ## Materi Kegiatan
+Silahkan unduh materi kegiatan pada link berikut ini 
+
 [1. Wahyu Nuryanto - SOC Functional Areas](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Materi/SOC%20Functional%20Areas.pdf)
 
-2. Firzha Ramadhan - Synchronising Information Security Actors
+[2. Firzha Ramadhan - Synchronising Information Security Actors](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Materi/Synchronising%20Information%20Security%20Actors.pdf)
 
 
 
