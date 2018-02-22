@@ -47,8 +47,9 @@ Hal inilah yang menjadi keprihatinan dari Firzha Ramadhan atau yang kerap disapa
 
 ## Dokumentasi Foto Kegiatan
 
+![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/IMG_0147.JPG)
 
-Kami mengucapkan terima kasih yang sebesar-besarnya atas kesediaan PT. Datacomm Diangraha menjadi host pada pertemuan kali ini. Semoga ini menjadi salah satu bentuk kolaborasi dan dukungan nyata bagi semua pihak termasuk pemerintah untuk menggalakkan kegiatan ini demi kemajuan bersama. Salam CDEF !!
+Kami mengucapkan terima kasih yang sebesar-besarnya atas kesediaan PT. Datacomm Diangraha menjadi host pada pertemuan kali ini. Semoga ini menjadi salah satu bentuk kolaborasi dan dukungan nyata dari semua pihak untuk menggalakkan kegiatan ini demi kemajuan bersama. Salam CDEF !!
 
 
 ## Materi Kegiatan
