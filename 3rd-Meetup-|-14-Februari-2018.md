@@ -4,6 +4,13 @@ Pada meetup kali ini (meetup ke-3), kini giliran PT. Datacomm yang menjadi lokas
 
 ![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/Flyer.jpeg)
 
+Kegiatan ini sengaja dilakukan di tanggal 14 Februari 2018, selain untuk memeriahkan hari Kasih Saya, tetapi juga sebagai hari peluncuran perdana Bulletin CDEF sebgai salah satu bentuk konkrit komunitas CDEF guna membangun dan mencerdaskan kehidupan bangsa khususnya dibidang cyber defense.
+
+Pada kali ini acara dibuka oleh Manajer PT. Datacomm Diangraha, dalam sambutannya beliau sangat mendukung terselenggaranya acara ini dan sebagai salah satu bentuk untuk membangun kesatuan dalam membangun keamanan siber di negeri ini meski peserta kegiatan berasal dari background yang berbeda-beda.
+
+![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/IMG_0116.JPG)
+
+
 ## Sesi Materi
 ### 1. SOC Functional Area - Wahyu Nuryanto (PT. Datacomm Diangraha)
 Materi ini dibawakan langsung oleh Wahyu Nuryanto selaku tuan rumah, dengan mengangkat topik mengenai SOC (Security Operation Center) Functional Area. Materi ini merupakan sesi berbagi pengalaman yang diperoleh oleh Wahyu Nuryanto setelah mengikuti training SANS. SOC sendiri secara harfiah memiliki fungsi untuk melakukan pelindungan kerahasiaan, integritas dan ketersediaan dari sistem informasi pada sebuah organisasi melalui proaktif desain dan konfigurasi, monitoring secara berkelanjutan dari sebuah sistem, mendeteksi aksi yang tidak diinginkan atau kondisi yang tidak diharapkan terjadi dengan tujuan untuk meminimalisir kerusakan dari dampak yang ditimbulkan.
@@ -39,6 +46,9 @@ Hal inilah yang menjadi keprihatinan dari Firzha Ramadhan atau yang kerap disapa
 
 
 ## Dokumentasi Foto Kegiatan
+
+
+Kami mengucapkan terima kasih yang sebesar-besarnya atas kesediaan PT. Datacomm Diangraha menjadi host pada pertemuan kali ini. Semoga ini menjadi salah satu bentuk kolaborasi dan dukungan nyata bagi semua pihak termasuk pemerintah untuk menggalakkan kegiatan ini demi kemajuan bersama. Salam CDEF !!
 
 
 ## Materi Kegiatan
