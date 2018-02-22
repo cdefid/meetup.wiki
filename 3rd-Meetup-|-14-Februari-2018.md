@@ -33,9 +33,9 @@ Setidaknya ketiga hal tersebut menimbulkan dampak yang cukup signifikan bagi dun
 
 Hal inilah yang menjadi keprihatinan dari Firzha Ramadhan atau yang kerap disapa Mas Temon untuk membangun kolaborasi dan sinkronisasi yang efektif diantara ketiga elemen tersebut, sehingga penerapan keamanan informasi menjadi hal yang prioritas dan memiliki arah yang jelas, kampanye kesadaran dan budaya keamanan informasi digalakkan sehingga pengguna lebih memahami pentingnya keamanan informasi dan akhirnya profesi keamanan informasi akan mendapatkan tempat yang layak seperti halnya di negara maju.
 
-### Diskusi Panel
+## Diskusi Panel
 
-### Launching Bulletin Komunitas CDEF
+## Launching Bulletin Komunitas CDEF
 
 
 ## Dokumentasi Foto Kegiatan
