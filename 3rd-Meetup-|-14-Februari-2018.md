@@ -50,6 +50,7 @@ Pada pertemuan kali ini sesi materi ditutup dengan acara diskusi panel dengan me
 Menurut pria yang hangat disapa om Rusdi yang juga merupakan Vice President ISC2 Indonesia, kemandirian adalah kemampuan kita dalam melakukan segala sesuatunya secara mandiri tanpa bergantung dengan orang lain. Salah satu hal yang beliau terapkan adalah melakukan pembangunan software dimana tempat dia bekerja secara mandiri melalui internal tim yang dimiliki, hingga ke pengujian keamanan yang dilakukan. Melalui tahapan ini sesungguhnya kita telah mendorong tumbuhnya kemandirian dalam lingkungan yang terkecil. Apabila seluruh pelaku industri, pegiat keamanan siber di Indonesia memiliki pemikiran yang sama, maka kita akan memiliki efek multiplier yang besar untuk menumbuhkan semangat kemandirian itu sendiri. 
 
 ![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/BPIG8289.jpg)
+_(Foto dari kiri ke kanan : Wahyu N, Rusdi Rachim, Paulus Tamba, TinTin, Frans) doc. Redaksi CDEF_
 
 > **Paulus Tamba**. "Sinergi dunia kampus dengan dunia profesional harus diwujudkan untuk membangun kemandirian."
 
