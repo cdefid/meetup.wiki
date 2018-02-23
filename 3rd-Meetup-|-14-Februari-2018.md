@@ -27,7 +27,7 @@ Secara konseptual terdapat 6(enam) area fungsional yang dijalankan di dalam sebu
 5. Forensic
 6. Self Assessment
 
-### 2. Synchronising Information Security Actors
+### 2. Synchronising Information Security Actors - Firzha "Temon" Ramadhan (Defenxor)
 Pada materi kali ini, pemapar yang merupakan co-founder komunitas CDEF mengangkat topik mengenai bagaimana permasalahan di lapangan dan cara membangun siknronisasi aktor keamanan informasi yang ada di Indonesia. Seperti diketahui bahwa aktor di dalam dunia keamanan informasi melibatkan "Triple Helix" yang tidak bisa saling terlepas satu sama lain, yakni Pemerintah selaku regulator, Vendor selaku penyedia jasa dan produk teknologi maupun obyek regulasi dan Pengguna selaku pemanfaat layanan dan obyek regulasi.
 
 Beberapa permasalahan yang diungkapkan mengenai kendala dalam terwujudnya sinkronisasi dari ketiga elemen tersebut yakni 
