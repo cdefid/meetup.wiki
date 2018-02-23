@@ -8,6 +8,8 @@ Kegiatan ini sengaja dilakukan di tanggal 14 Februari 2018, selain untuk memeria
 
 Pada kali ini acara dibuka oleh General Manajer Cybersecurity & Digital Transformation PT. Datacomm Diangraha yakni Bapak Betha Aris Susanto, dalam sambutannya beliau sangat mendukung terselenggaranya acara ini dan sebagai salah satu bentuk untuk membangun kesatuan dalam membangun keamanan siber di negeri ini meski peserta kegiatan berasal dari background yang berbeda-beda.
 
+![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/IMG001.jpeg)
+
 ![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/IMG_0116.JPG)
 
 
@@ -41,6 +43,23 @@ Setidaknya ketiga hal tersebut menimbulkan dampak yang cukup signifikan bagi dun
 Hal inilah yang menjadi keprihatinan dari Firzha Ramadhan atau yang kerap disapa Mas Temon untuk membangun kolaborasi dan sinkronisasi yang efektif diantara ketiga elemen tersebut, sehingga penerapan keamanan informasi menjadi hal yang prioritas dan memiliki arah yang jelas, kampanye kesadaran dan budaya keamanan informasi digalakkan sehingga pengguna lebih memahami pentingnya keamanan informasi dan akhirnya profesi keamanan informasi akan mendapatkan tempat yang layak seperti halnya di negara maju.
 
 ## Diskusi Panel
+Pada pertemuan kali ini sesi materi ditutup dengan acara diskusi panel dengan menghadirkan pegiat, praktisi dan konsultan keamanan siber yang sudah sangat berpengalaman dengan dunia keamanan siber di Indonesia. Kali ini diskusi panel mengangkat tema mengenai "Kemandirian Teknologi Informasi dalam IT Security", berikut ringkasan dari diskusi tersebut
+
+**Rusdi Rachim**
+Menurut pria yang hangat disapa om Rusdi yang juga merupakan Vice President ISC2 Indonesia, kemandirian adalah kemampuan kita dalam melakukan segala sesuatunya secara mandiri tanpa bergantung dengan orang lain. Salah satu hal yang beliau terapkan adalah melakukan pembangunan software dimana tempat dia bekerja secara mandiri melalui internal tim yang dimiliki, hingga ke pengujian keamanan yang dilakukan. Melalui tahapan ini sesungguhnya kita telah mendorong tumbuhnya kemandirian dalam lingkungan yang terkecil. Apabila seluruh pelaku industri, pegiat keamanan siber di Indonesia memiliki pemikiran yang sama, maka kita akan memiliki efek multiplier yang besar untuk menumbuhkan semangat kemandirian itu sendiri. 
+
+![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/BPIG8289.jpg)
+
+**Paulus Tamba**
+Berbicara kemandirian dalam lingkup yang luas (nasional), apabila kita dihadapkan pada tantangan apakah kita mampu membuat produk teknologi keamanan siber dengan skala enterprise, maka jawabannya adalah kita mampu-mampu saja. Namun pertanyaan yang harus kita tanyakan kepada diri sendiri adalah butuh berapa lama ini diwujudkan yang menjadi problem utama. Selain itu menurut om Paulus, bahwa hampir sebagian besar pegiat keamanan siber di Indonesia bergelut pada tataran operasional teknologi, namun belum menyentuh domain riset teknologi keamanan siber, hal ini yang mengafirmasi bahwa kita masih memerlukan proses dan waktu yang panjang untuk mencapai kemandirian teknologi keamanan siber. Hal lain yang tidak kalah penting adalah adanya jurang pemisah yang sangat tegas antara kampus dan dunia praktisi, umumnya bangku kuliah hanya berbicara teori di dalam buku tapi tidak melihat kenyataan yang terjadi di lapangan, sehingga hal ini juga menjadi salah satu faktor diperlukan adanya sinergi antara dunia kampus dan dunia praktisi. Tentu harapannya pemerintah bisa melihat permasalahan ini untuk menjadi benang merah penghubung antara dunia kampus dan dunia praktisi.
+
+![](https://github.com/cdefcomm/meetup/blob/master/3rd%20Meetup%20-%2014%20Februari%202018/Foto/IMG_0149.JPG)
+
+**Burman "TinTin" Noviansyah**
+Menurut pria yang hangat disapa TinTin, ada beberapa faktor mengapa kemandirian itu belum terwujud hingga saat ini, yakni Pemerintah, Iklim Industri dan Sumber Daya Manusia. Dari kesemua faktor ini, Pemerintah memiliki peran yang sangat dominan dalam menyebabkan mengapa kita terlambat atau belum dapat mencapai kemandirian yang diharapkan. Hal ini bisa kita lihat sejauh mana kontribusi pemerintah memberikan iklim yang kondusif bagi pelaku industri lokal untuk mengembangkan teknologinya, di beberapa negara maju pemerintah mendorong tumbuhnya industri lokal untuk berkembang dengan berbagai macam insentif riset maupun penggunaan produk industri lokal di beberapa area pemerintahan sehingga industri lokal mendapatkan ruang untuk terus berkembang. Senada eperti yang dikatakan oleh om Paulus Tamba, beliau juga melihat bahwa kapabilitas sumber daya manusia khususnya dalam hal riset teknologi siber memang harus ditingkatkan, kecenderungan yang tumbuh di kampus saat ini adalah kampus hanya memikirkan bahwa lulusan mereka dapat digunakan di dunia kerja, sehingga apa yang diajarkan di kampus adalah hal yang sifatnya praktikal dan tidak mengedepankan konsep fundamental keamanan siber itu sendiri. Selain itu standard penggajian pelaku, praktisi maupun profesional keamanan siber di Indonesia masih jauh dengan standard yang ada pada umumnya, jadi kita jangan heran kalo sumber daya manusia kita yang berkualitas lebih memilih untuk bekerja di luar negeri.
+
+**Frans**
+Menurut om Frans, yang merupakan salah satu
 
 ## Launching Bulletin Komunitas CDEF
 
