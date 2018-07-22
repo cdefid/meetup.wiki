@@ -62,7 +62,7 @@ Namun menurut Bu Ibeth, agak sedikit pesimis membangun ketertarikan wanita di du
 Sementara menurut mba Normis untuk kondisi di luar pulau Jawa, kalangan wanita belum begitu mengenal profesi keamanan siber sehingga sangat minim pegiat keamann siber wanita yang berasal dari luar pulau Jawa. Maka diharapkan program edukasi mengenai keamanan siber bagi kaum wanita perlu digalakkan khusus untuk wilayah di luar pulau Jawa.
  
 ### Simak Lengkap Diskusinya di URL berikut
-https://www.youtube.com/watch?v=0P4mLlyCxbI
+https://www.youtube.com/watch?v=0P4mLlyCxbI dan
 https://www.youtube.com/watch?v=L3lKunnfo8M
 
 
