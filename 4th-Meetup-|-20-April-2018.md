@@ -71,7 +71,7 @@ Silahkan unduh materi kegiatan pada link berikut ini
 
 [1. Ahmad Zam Zami - How My Website Got Hacked](https://github.com/cdefcomm/meetup/blob/master/4th%20Meetup%20-%2020%20April%202018/Materi/How%20My%20Website%20Got%20Hacked.pdf)
 
-[Atik Pilihanto - "Red Teaming : Emulating Advanced Adversaries in Cyberspace"](https://github.com/cdefcomm/meetup/blob/master/4th%20Meetup%20-%2020%20April%202018/Materi/Red_Teaming_Emul_Adv_Adver%20(rev2).pdf)
+[2. Atik Pilihanto - "Red Teaming : Emulating Advanced Adversaries in Cyberspace"](https://github.com/cdefcomm/meetup/blob/master/4th%20Meetup%20-%2020%20April%202018/Materi/Red_Teaming_Emul_Adv_Adver%20(rev2).pdf)
 
 
 
