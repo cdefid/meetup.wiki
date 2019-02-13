@@ -25,4 +25,9 @@ Materi pertama dibawakan oleh perwakilan tuan rumah yakni Mas Ferry Afit Kurniaw
 
 Hal lain yang juga dapat menjadi pelajaran kita bersama dari sesi ini adalah bahwa pengalaman dalam menghadapi insiden yang dihadapi oleh pihak lain merupakan pengalaman yang sangat berharga bagi kita oleh karenanya kita diharapkan selalu update terhadap hal ini baik melalui informasi trend ancaman melalui website, newsfeed ataupun media sosial seperti telegram (channel yang cukup bagus yakni @secnewsfeeds).
 
+Pada bagian akhir mas Ferry menyampaikan kata mutiara yang sangat menarik mengenai penananganan insiden 
+
+> IR needs people, because successfull IR requires thinking, Anton Chuvakin
+
+
 ## Dokumentasi Kegiatan
