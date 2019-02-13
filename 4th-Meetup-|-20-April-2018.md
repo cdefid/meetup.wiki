@@ -1,4 +1,4 @@
-# Liputan Kegiatan 4rd Meetup Komunitas CDEF di Indonesia Cloud
+# Liputan Kegiatan 4th Meetup Komunitas CDEF di Indonesia Cloud
 
 Pada Meetup kali ini atau tepatnya meetup ke-4 komunitas cyber defense diselenggarakan pada tanggal 20 April 2018 bertempat di kantor Indonesia Cloud, Menara MTH, Jl. MT Haryono Kav.23. Meetup kali ini mengangkat topik mengenai "Wanita Dalam Dunia Keamanan Informasi Indonesia" karena sekaligus bertepatan dengan peringatan Hari Kartini yang jatuh pada tanggal 21 April 2018. Hal ini cukup menarik karena hampir sebagian besar orang mengenal bahwa dunia keamanan siber maupun keamanan informasi lebih identik dengan kaum Adam, namun ternyata persepsi hampir sebagian besar orang selama ini salah karena banyak juga pegiat keamanan siber dan informasi yang  berasal dari kaum hawa. Hal inilah yang coba digali dalam meetup kali ini dalam sesi diskusi panel, untuk berbagi pengalaman, wawasan dan informasi serta memotivasi para pegiat keamanan informasi dan siber khususnya kaum hawa.
 
