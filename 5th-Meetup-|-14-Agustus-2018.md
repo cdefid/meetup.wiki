@@ -29,5 +29,12 @@ Pada bagian akhir mas Ferry menyampaikan kata mutiara yang sangat menarik mengen
 
 > IR needs people, because successfull IR requires thinking, Anton Chuvakin
 
+Materi dapat diunduh pada link berikut
+[Learning From Incident](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Materi/Learning%20from%20Incident%20-%20CDEF5th.pdf)
+
+## Ritchie Fergindo (PT Horangi) - Sniper Forensics
+
+## Launching Bulletin CDEF Edisi ke-3
+Pada kesempatan
 
 ## Dokumentasi Kegiatan
