@@ -33,8 +33,24 @@ Materi dapat diunduh pada link berikut
 [Learning From Incident](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Materi/Learning%20from%20Incident%20-%20CDEF5th.pdf)
 
 ## Ritchie Fergindo (PT Horangi) - Sniper Forensics
+![Ritchie](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%207.jpeg)
 
 ## Launching Bulletin CDEF Edisi ke-3
-Pada kesempatan
+Pada kesempatan juga dilakukan launching bulletin CDEF edisi ke-3 yang mengangkat tema kemerdekaan. Pada edisi kali ini juga diangkat dua tokoh di bidang keamanan siber Indonesia yang sudah malang melintang di dunia keamanan siber Indonesia yakni om TinTin dan om Paulus Tamba. Namun launching kali ini baru disampaikan teasernya, untuk membuat publik penasaran apa saja materi di edisi kali ini.
+
+![Launching Bulletin](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%203.jpeg)
+
+Buat yang mau baca lengkapnya dapat diunduh di link berikut
+[Buletin CDEF Edisi ke-3](https://s.id/cdefbulletin03)
 
 ## Dokumentasi Kegiatan
+
+Berikut dokumentasi kegiatan meetup ke-3 di Graha Merah Putih, PT Telkom Indonesia
+
+![](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%201.jpeg)
+
+![](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%205.jpeg)
+
+![](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%206.jpeg)
+
+**Kami mengucapkan terima kasih yang sebesar-besarnya atas kesediaan PT. Telkom Indonesia menjadi host pada pertemuan kali ini. Semoga ini menjadi salah satu bentuk kolaborasi dan dukungan nyata dari semua pihak untuk menggalakkan kegiatan ini demi kemajuan bersama. Salam CDEF !!**
