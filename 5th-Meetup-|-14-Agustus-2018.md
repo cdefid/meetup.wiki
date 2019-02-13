@@ -53,4 +53,6 @@ Berikut dokumentasi kegiatan meetup ke-3 di Graha Merah Putih, PT Telkom Indones
 
 ![](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%206.jpeg)
 
+![](https://github.com/cdefcomm/meetup/blob/master/5th%20Meetup%20-%2014%20Agustus%202018/Foto/TELKOM%208.jpeg)
+
 **Kami mengucapkan terima kasih yang sebesar-besarnya atas kesediaan PT. Telkom Indonesia menjadi host pada pertemuan kali ini. Semoga ini menjadi salah satu bentuk kolaborasi dan dukungan nyata dari semua pihak untuk menggalakkan kegiatan ini demi kemajuan bersama. Salam CDEF !!**
